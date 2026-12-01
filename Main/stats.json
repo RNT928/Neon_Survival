@@ -1,0 +1,26 @@
+{
+  "peak": 8,
+  "visits": 825,
+  "matches": 393,
+  "kills": 6922,
+  "errors": 480,
+  "lastError": {
+    "where": "uncaught",
+    "message": "R.createLimiter is not a function",
+    "time": 1795931080281
+  },
+  "modes": {
+    "z1": 226,
+    "z2": 20,
+    "1v1": 119,
+    "z3": 4,
+    "2v2": 13,
+    "z4": 1,
+    "ffa": 1,
+    "ctf": 2,
+    "koth": 1,
+    "gungame": 4,
+    "tdm": 1,
+    "laststand": 1
+  }
+}
