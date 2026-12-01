@@ -1,0 +1,517 @@
+[
+  {
+    "id": "tmwts7zcke475",
+    "kind": "daily",
+    "name": "Daily Cup",
+    "mode": "solo",
+    "teamSize": 1,
+    "status": "finished",
+    "startsAt": 1795469565620,
+    "registrationOpensAt": 1795462365620,
+    "maxEntrants": 32,
+    "rewards": {
+      "first": {
+        "credits": 500
+      },
+      "second": {
+        "credits": 300
+      },
+      "semifinalist": {
+        "credits": 150
+      },
+      "participation": {
+        "credits": 50
+      }
+    },
+    "entrants": [],
+    "bracket": null,
+    "results": [],
+    "cancelled": true,
+    "finishedAt": 1795470078149
+  },
+  {
+    "id": "tmx0ptmo059ca",
+    "kind": "weekly",
+    "name": "Weekly Showdown",
+    "mode": "duo",
+    "teamSize": 2,
+    "status": "finished",
+    "startsAt": 1795934700000,
+    "registrationOpensAt": 1795848300000,
+    "maxEntrants": 32,
+    "rewards": {
+      "first": {
+        "credits": 2000,
+        "skin": "tn_weekly",
+        "title": "tn_weekly_champ",
+        "badge": "tn_weekly_gold"
+      },
+      "second": {
+        "credits": 1200,
+        "badge": "tn_weekly_silver"
+      },
+      "semifinalist": {
+        "credits": 600
+      },
+      "participation": {
+        "credits": 100
+      }
+    },
+    "entrants": [
+      {
+        "id": "c02f1e",
+        "name": "testing_2's team",
+        "captain": "testing_2",
+        "members": [
+          "testing_2",
+          "RNT"
+        ],
+        "registeredAt": 1795848350345
+      },
+      {
+        "id": "d665b5",
+        "name": "testing_33's team",
+        "captain": "testing_33",
+        "members": [
+          "testing_33",
+          "testing_4"
+        ],
+        "registeredAt": 1795848404265
+      }
+    ],
+    "bracket": {
+      "size": 2,
+      "rounds": [
+        [
+          {
+            "id": "0-0",
+            "round": 0,
+            "index": 0,
+            "a": "d665b5",
+            "b": "c02f1e",
+            "winner": "c02f1e",
+            "loser": "d665b5",
+            "status": "done",
+            "bye": false,
+            "room": null,
+            "readyAt": 1795934701189
+          }
+        ]
+      ],
+      "championId": "c02f1e"
+    },
+    "results": [],
+    "startedAt": 1795934701189,
+    "finishedAt": 1795934883491
+  },
+  {
+    "id": "tmxw5idc04d76",
+    "kind": "seasonal",
+    "name": "Winter Overdrive Invitational",
+    "mode": "trio",
+    "teamSize": 3,
+    "status": "upcoming",
+    "startsAt": 1797789600000,
+    "registrationOpensAt": 1797530400000,
+    "maxEntrants": 64,
+    "rewards": {
+      "first": {
+        "credits": 10000,
+        "skin": "tn_winter",
+        "title": "tn_winter_champ",
+        "badge": "tn_winter_gold"
+      },
+      "second": {
+        "credits": 6000,
+        "badge": "tn_winter_silver"
+      },
+      "semifinalist": {
+        "credits": 3000,
+        "badge": "tn_winter_bronze"
+      },
+      "participation": {
+        "credits": 300,
+        "badge": "tn_winter_player"
+      }
+    },
+    "entrants": [],
+    "bracket": null,
+    "results": [],
+    "seasonId": "Winter Overdrive Invitational:1797789600000"
+  },
+  {
+    "id": "tmwv0280084fd",
+    "kind": "daily",
+    "name": "Daily Cup",
+    "mode": "solo",
+    "teamSize": 1,
+    "status": "finished",
+    "startsAt": 1795543200000,
+    "registrationOpensAt": 1795536000000,
+    "maxEntrants": 32,
+    "rewards": {
+      "first": {
+        "credits": 500
+      },
+      "second": {
+        "credits": 300
+      },
+      "semifinalist": {
+        "credits": 150
+      },
+      "participation": {
+        "credits": 50
+      }
+    },
+    "entrants": [],
+    "bracket": null,
+    "results": [],
+    "cancelled": true,
+    "finishedAt": 1795550948651
+  },
+  {
+    "id": "tmwwfi2o0a222",
+    "kind": "daily",
+    "name": "Daily Cup",
+    "mode": "solo",
+    "teamSize": 1,
+    "status": "finished",
+    "startsAt": 1795572000000,
+    "registrationOpensAt": 1795564800000,
+    "maxEntrants": 32,
+    "rewards": {
+      "first": {
+        "credits": 500
+      },
+      "second": {
+        "credits": 300
+      },
+      "semifinalist": {
+        "credits": 150
+      },
+      "participation": {
+        "credits": 50
+      }
+    },
+    "entrants": [
+      {
+        "id": "78c1ea",
+        "name": "RNT",
+        "captain": "RNT",
+        "members": [
+          "RNT"
+        ],
+        "registeredAt": 1795564880124
+      },
+      {
+        "id": "d90025",
+        "name": "DODO67",
+        "captain": "DODO67",
+        "members": [
+          "DODO67"
+        ],
+        "registeredAt": 1795566686278
+      },
+      {
+        "id": "62fcab",
+        "name": "Myres",
+        "captain": "Myres",
+        "members": [
+          "Myres"
+        ],
+        "registeredAt": 1795566688122
+      }
+    ],
+    "bracket": {
+      "size": 4,
+      "rounds": [
+        [
+          {
+            "id": "0-0",
+            "round": 0,
+            "index": 0,
+            "a": "62fcab",
+            "b": null,
+            "winner": "62fcab",
+            "loser": null,
+            "status": "done",
+            "bye": true,
+            "room": null
+          },
+          {
+            "id": "0-1",
+            "round": 0,
+            "index": 1,
+            "a": "d90025",
+            "b": "78c1ea",
+            "winner": "78c1ea",
+            "loser": "d90025",
+            "status": "done",
+            "bye": false,
+            "room": null,
+            "readyAt": 1795572279269
+          }
+        ],
+        [
+          {
+            "id": "1-0",
+            "round": 1,
+            "index": 0,
+            "a": "62fcab",
+            "b": "78c1ea",
+            "winner": "78c1ea",
+            "loser": "62fcab",
+            "status": "done",
+            "bye": false,
+            "room": null,
+            "readyAt": 1795574493022
+          }
+        ]
+      ],
+      "championId": "78c1ea"
+    },
+    "results": [],
+    "startedAt": 1795572279269,
+    "finishedAt": 1795586680818
+  },
+  {
+    "id": "tmwwwncw0ef60",
+    "kind": "daily",
+    "name": "Daily Cup",
+    "mode": "solo",
+    "teamSize": 1,
+    "status": "finished",
+    "startsAt": 1795658400000,
+    "registrationOpensAt": 1795651200000,
+    "maxEntrants": 32,
+    "rewards": {
+      "first": {
+        "credits": 500
+      },
+      "second": {
+        "credits": 300
+      },
+      "semifinalist": {
+        "credits": 150
+      },
+      "participation": {
+        "credits": 50
+      }
+    },
+    "entrants": [],
+    "bracket": null,
+    "results": [],
+    "cancelled": true,
+    "finishedAt": 1795661252426
+  },
+  {
+    "id": "tmwyc37k0cda1",
+    "kind": "daily",
+    "name": "Daily Cup",
+    "mode": "solo",
+    "teamSize": 1,
+    "status": "finished",
+    "startsAt": 1795744800000,
+    "registrationOpensAt": 1795737600000,
+    "maxEntrants": 32,
+    "rewards": {
+      "first": {
+        "credits": 500
+      },
+      "second": {
+        "credits": 300
+      },
+      "semifinalist": {
+        "credits": 150
+      },
+      "participation": {
+        "credits": 50
+      }
+    },
+    "entrants": [],
+    "bracket": null,
+    "results": [],
+    "cancelled": true,
+    "finishedAt": 1795769644036
+  },
+  {
+    "id": "tmwzrj2804938",
+    "kind": "daily",
+    "name": "Daily Cup",
+    "mode": "solo",
+    "teamSize": 1,
+    "status": "finished",
+    "startsAt": 1795831200000,
+    "registrationOpensAt": 1795824000000,
+    "maxEntrants": 32,
+    "rewards": {
+      "first": {
+        "credits": 500
+      },
+      "second": {
+        "credits": 300
+      },
+      "semifinalist": {
+        "credits": 150
+      },
+      "participation": {
+        "credits": 50
+      }
+    },
+    "entrants": [],
+    "bracket": null,
+    "results": [],
+    "cancelled": true,
+    "finishedAt": 1795839839774
+  },
+  {
+    "id": "tmx16yww040c7",
+    "kind": "daily",
+    "name": "Daily Cup",
+    "mode": "solo",
+    "teamSize": 1,
+    "status": "finished",
+    "startsAt": 1795917600000,
+    "registrationOpensAt": 1795910400000,
+    "maxEntrants": 32,
+    "rewards": {
+      "first": {
+        "credits": 500
+      },
+      "second": {
+        "credits": 300
+      },
+      "semifinalist": {
+        "credits": 150
+      },
+      "participation": {
+        "credits": 50
+      }
+    },
+    "entrants": [],
+    "bracket": null,
+    "results": [],
+    "cancelled": true,
+    "finishedAt": 1795918708832
+  },
+  {
+    "id": "tmx2merk04850",
+    "kind": "daily",
+    "name": "Daily Cup",
+    "mode": "solo",
+    "teamSize": 1,
+    "status": "finished",
+    "startsAt": 1796004000000,
+    "registrationOpensAt": 1795996800000,
+    "maxEntrants": 32,
+    "rewards": {
+      "first": {
+        "credits": 500
+      },
+      "second": {
+        "credits": 300
+      },
+      "semifinalist": {
+        "credits": 150
+      },
+      "participation": {
+        "credits": 50
+      }
+    },
+    "entrants": [],
+    "bracket": null,
+    "results": [],
+    "cancelled": true,
+    "finishedAt": 1796005861776
+  },
+  {
+    "id": "tmxbh8e003533",
+    "kind": "weekly",
+    "name": "Weekly Showdown",
+    "mode": "duo",
+    "teamSize": 2,
+    "status": "upcoming",
+    "startsAt": 1796539500000,
+    "registrationOpensAt": 1796453100000,
+    "maxEntrants": 32,
+    "rewards": {
+      "first": {
+        "credits": 2000,
+        "skin": "tn_weekly",
+        "title": "tn_weekly_champ",
+        "badge": "tn_weekly_gold"
+      },
+      "second": {
+        "credits": 1200,
+        "badge": "tn_weekly_silver"
+      },
+      "semifinalist": {
+        "credits": 600
+      },
+      "participation": {
+        "credits": 100
+      }
+    },
+    "entrants": [],
+    "bracket": null,
+    "results": []
+  },
+  {
+    "id": "tmx41um800ea0",
+    "kind": "daily",
+    "name": "Daily Cup",
+    "mode": "solo",
+    "teamSize": 1,
+    "status": "finished",
+    "startsAt": 1796090400000,
+    "registrationOpensAt": 1796083200000,
+    "maxEntrants": 32,
+    "rewards": {
+      "first": {
+        "credits": 500
+      },
+      "second": {
+        "credits": 300
+      },
+      "semifinalist": {
+        "credits": 150
+      },
+      "participation": {
+        "credits": 50
+      }
+    },
+    "entrants": [],
+    "bracket": null,
+    "results": [],
+    "cancelled": true,
+    "finishedAt": 1796097204847
+  },
+  {
+    "id": "tmx5hagw0e3ea",
+    "kind": "daily",
+    "name": "Daily Cup",
+    "mode": "solo",
+    "teamSize": 1,
+    "status": "upcoming",
+    "startsAt": 1796176800000,
+    "registrationOpensAt": 1796169600000,
+    "maxEntrants": 32,
+    "rewards": {
+      "first": {
+        "credits": 500
+      },
+      "second": {
+        "credits": 300
+      },
+      "semifinalist": {
+        "credits": 150
+      },
+      "participation": {
+        "credits": 50
+      }
+    },
+    "entrants": [],
+    "bracket": null,
+    "results": []
+  }
+]
