@@ -49,3 +49,4 @@
 {"time":"2026-12-01T05:47:15.426Z","level":"info","event":"connect","data":{"ip":"127.0.0.1"}}
 {"time":"2026-12-01T05:47:23.264Z","level":"info","event":"connect","data":{"ip":"127.0.0.1"}}
 {"time":"2026-12-01T06:08:48.615Z","level":"info","event":"ddos_ready","data":{"trustProxy":false,"localExempt":true,"maxPerIp":8,"maxTotal":500}}
+{"time":"2026-12-01T06:20:47.644Z","level":"info","event":"ddos_ready","data":{"trustProxy":false,"localExempt":true,"maxPerIp":8,"maxTotal":500}}
