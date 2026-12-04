@@ -1142,6 +1142,7 @@ const STAFF = {
     'RNT': 'owner',
     'Firelighter': 'admin',
     'beanson': 'mod',
+    'Cryozync': 'mod',
 };
 
 const ROLE_LEVEL = { mod: 1, admin: 2, owner: 3 };
