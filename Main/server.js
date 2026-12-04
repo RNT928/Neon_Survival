@@ -2,22 +2,20 @@ const express = require('express');
 const crypto = require('crypto');
 const fs = require('fs');
 const path = require('path');
-const DATA_DIR = process.env.RAILWAY_VOLUME_MOUNT_PATH || process.env.DATA_DIR || __dirname;
-try { fs.mkdirSync(DATA_DIR, { recursive: true }); } catch (e) { }
 const { promisify } = require('util')
 const scryptAsync = promisify(crypto.scrypt);
 if (typeof global.FRAMING_ALLOWED === 'undefined') global.FRAMING_ALLOWED = false;
-const V = require('../security/12-inputValidation');
-const L = require('../security/11-logging');
-const D = require('../security/10-ddosResilience');
-const DB = require('../security/9-databaseSecurity');
-const MI = require('../security/8-matchIntegrity');
-const E = require('../security/6-economyProtection');
-const C = require('../security/5-chatSecurity');
-const A = require('../security/4-accountProtection');
-const R = require('../security/3-rateLimiter');
-const S = require('../security/2-serverValidation');
-const AC = require('../security/1-antiCheat');
+const V = require('../Security/12-inputValidation');
+const L = require('../Security/11-logging');
+const D = require('../Security/10-ddosResilience');
+const DB = require('../Security/9-databaseSecurity');
+const MI = require('../Security/8-matchIntegrity');
+const E = require('../Security/6-economyProtection');
+const C = require('../Security/5-chatSecurity');
+const A = require('../Security/4-accountProtection');
+const R = require('../Security/3-rateLimiter');
+const S = require('../Security/2-serverValidation');
+const AC = require('../Security/1-antiCheat');
 
 const app = express();
 const http = require('http').createServer(app);
@@ -502,7 +500,7 @@ function skinOf(u) {
     return it && ruleMet(u, it.rule) && it.v ? it.v : '';
 }
 
-const metricsFile = path.join(DATA_DIR, 'stats.json');
+const metricsFile = path.join(__dirname, 'stats.json');
 const metrics = {
     peak: 0,
     visits: 0,
@@ -627,7 +625,7 @@ function recordMatch(u, room, p, outcome, xp) {
     if (u.history.length > MAX_HISTORY) u.history.length = MAX_HISTORY;
 }
 
-const usersFile = path.join(DATA_DIR, 'users.json');
+const usersFile = path.join(__dirname, 'users.json');
 const usersTempFile = usersFile + '.tmp';
 let users = Object.create(null);
 
@@ -691,7 +689,7 @@ if (fs.existsSync(usersFile)) {
     } catch (err) {
         console.log("DATABASE ERROR:", err);
         try {
-            fs.copyFileSync(usersFile, path.join(DATA_DIR, `users.corrupt-${Date.now()}.bak`));
+            fs.copyFileSync(usersFile, path.join(__dirname, `users.corrupt-${Date.now()}.bak`));
         } catch (copyErr) {
             console.log("DATABASE BACKUP ERROR:", copyErr);
         }
@@ -736,7 +734,7 @@ function saveUsersSync() {
     }
 }
 
-const lbFile = path.join(DATA_DIR, 'leaderboard.json');
+const lbFile = path.join(__dirname, 'leaderboard.json');
 const LB_LIMIT = 50;
 const LB_CACHE_MS = 4000;
 const LB_MIN_WINRATE_MATCHES = 10;
@@ -808,7 +806,7 @@ function lbLoad() {
     } catch (err) {
         console.log('LEADERBOARD ERROR:', err);
         try {
-            fs.copyFileSync(lbFile, path.join(DATA_DIR, `leaderboard.corrupt-${Date.now()}.bak`));
+            fs.copyFileSync(lbFile, path.join(__dirname, `leaderboard.corrupt-${Date.now()}.bak`));
         } catch (copyErr) {
             console.log('LEADERBOARD BACKUP ERROR:', copyErr);
         }
@@ -1144,7 +1142,6 @@ const STAFF = {
     'RNT': 'owner',
     'Firelighter': 'admin',
     'beanson': 'mod',
-    'Cryozync': 'mod'
 };
 
 const ROLE_LEVEL = { mod: 1, admin: 2, owner: 3 };
@@ -1170,7 +1167,7 @@ function canUseWeapon(username, weaponId) {
     return !!getRole(username);
 }
 
-const bansFile = path.join(DATA_DIR, 'bans.json');
+const bansFile = path.join(__dirname, 'bans.json');
 let bans = [];
 
 try {
@@ -1524,7 +1521,7 @@ function kickOnline(name, message) {
     return true;
 }
 
-const newsFile = path.join(DATA_DIR, 'news.json');
+const newsFile = path.join(__dirname, 'news.json');
 let news = [];
 
 try {
@@ -1544,7 +1541,7 @@ function saveNews() {
     }
 }
 
-const tourneyFile = path.join(DATA_DIR, 'tournaments.json');
+const tourneyFile = path.join(__dirname, 'tournaments.json');
 
 
 const TOURNEY_MODES = {
@@ -2862,7 +2859,7 @@ function spawnPoint(room, team, slot, jitter) {
 }
 
 function makePlayer(room, user, socketId, team, slot, now) {
-    const weaponId = room.category !== 'zombie' && hasOwn(catalog.weapons, user.equipped) && canUseWeapon(user.username, user.equipped) ? user.equipped : 'pistol';
+    const weaponId = hasOwn(catalog.weapons, user.equipped) && canUseWeapon(user.username, user.equipped) ? user.equipped : 'pistol';
     const p = {
         id: user.username,
         username: user.username,
@@ -4632,7 +4629,7 @@ function createLimiter() {
     };
 }
 
-const reportsFile = path.join(DATA_DIR, 'reports.json');
+const reportsFile = path.join(__dirname, 'reports.json');
 const reportsTempFile = reportsFile + '.tmp';
 const REPORT_REASONS = ['Aimbot or auto-aim', 'Wall hacks or ESP', 'Speed or teleport', 'Exploiting a glitch', 'Other'];
 const REPORT_LEVELS = ['none', 'watch', 'suspicious', 'likely'];
