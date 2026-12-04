@@ -2928,6 +2928,35 @@
             padding: 14px 18px 8px;
         }
 
+        #admin .panel-body {
+            overflow-y: scroll;
+            overscroll-behavior: contain;
+            -webkit-overflow-scrolling: touch;
+            touch-action: pan-y;
+            scrollbar-width: thin;
+            scrollbar-color: var(--cyan) rgba(255, 255, 255, 0.08);
+        }
+
+        #admin .panel-body::-webkit-scrollbar {
+            width: 10px;
+        }
+
+        #admin .panel-body::-webkit-scrollbar-track {
+            background: rgba(255, 255, 255, 0.08);
+        }
+
+        #admin .panel-body::-webkit-scrollbar-thumb {
+            background: var(--cyan);
+            border-radius: 5px;
+            border: 2px solid transparent;
+            background-clip: padding-box;
+        }
+
+        #admin .panel-body::-webkit-scrollbar-thumb:hover {
+            background: #fff;
+            background-clip: padding-box;
+        }
+
         #admin .panel-foot {
             padding: 10px 18px;
             min-height: 46px;
@@ -11350,7 +11379,7 @@
             shown: false
         };
 
-        const DEFAULT_SERVER_URL = 'https://play.neonsurvival.com';
+        const DEFAULT_SERVER_URL = /^https?:/i.test(location.protocol) ? location.origin : 'https://neonsurvival.com';
 
         function normalizeUrl(u) {
             u = String(u || '').trim();
@@ -21252,19 +21281,6 @@
             const me = Object.assign(base, raw);
             if (!Array.isArray(me.lo) || !me.lo.length) me.lo = ['pistol'];
             if (!me.ammo || typeof me.ammo !== 'object') me.ammo = {};
-            // Zombie modes: everyone starts with the default MK-1 Pistol (id 'pistol') and nothing else.
-            // Any other gun only shows up once it is bought in the supply shop (reconnects keep whatever you have).
-            if (G && G.mode && G.mode.category === 'zombie' && W().pistol) {
-                if (!G.zBought) G.zBought = new Set();
-                const keepAll = !!(G.m && G.m.resumed);
-                const hidden = keepAll ? [] : me.lo.filter(id => id !== 'pistol' && !G.zBought.has(id));
-                if (hidden.length) {
-                    if (hidden.includes(me.w)) { me.w = 'pistol'; G.reqSwitch = 'pistol'; }
-                    me.lo = me.lo.filter(id => !hidden.includes(id));
-                }
-                if (!me.lo.includes('pistol')) me.lo = ['pistol'].concat(me.lo);
-                if (me.ammo.pistol == null) me.ammo.pistol = W().pistol.maxAmmo;
-            }
             if (!W()[me.w]) me.w = me.lo[0];
             if (!Number.isFinite(Number(me.sm))) me.sm = 1;
             return me;
@@ -21274,7 +21290,6 @@
             const P = G.P;
             if (!G.ready) {
                 G.ready = true;
-                if (G.mode && G.mode.category === 'zombie' && me.w !== 'pistol' && me.lo.includes('pistol')) G.reqSwitch = 'pistol';
                 G.seq = me.ack | 0;
                 P.px = me.x;
                 P.py = me.y;
@@ -21959,7 +21974,6 @@
             const r = await request('match:buy', { kind: 'weapon', id: d.id });
             if (r.ok) {
                 Sfx.buy();
-                if (G.zBought) G.zBought.add(d.id);
                 G.reqSwitch = d.id;
             } else toast(r.error || 'Could not buy that', 'bad');
         });
